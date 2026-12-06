@@ -242,6 +242,7 @@ const VerifyEmail = () => {
       contentContainerStyle={{ flexGrow: 1, paddingBottom: 24 }}
       keyboardShouldPersistTaps="handled"
       keyboardDismissMode="on-drag"
+         showsVerticalScrollIndicator={false}
     >
           <Pressable
             onPress={() => router.back()}

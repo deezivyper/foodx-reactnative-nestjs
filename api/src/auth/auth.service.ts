@@ -567,7 +567,7 @@ export class AuthService {
             throw new BadRequestException('Invalid or expired password reset code');
         }
 
-        return { msg: 'Password reset successfully' };
+        return { msg: 'Password reset successful' };
     }
 
 }
