@@ -28,9 +28,6 @@ export class UsersService {
     return user
     }catch(err){
       console.log(err)
-      if ((err as { code?: string }).code === '23505') { // Postgres unique violation
-        throw new ConflictException('Please try again');
-      }
       throw new InternalServerErrorException('Unable to proceed further at the moment')
     }
   }

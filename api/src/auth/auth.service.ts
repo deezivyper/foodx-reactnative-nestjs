@@ -453,7 +453,7 @@ export class AuthService {
     async resendVerify(dto: ResendDto){
         const email = dto.email.trim().toLowerCase()
         const user = await this.userService.findOneByEmail(email)
-        if(!user) throw new BadRequestException('Invalid or expired verification code')
+        if(!user) throw new BadRequestException('An activation email has been sent, if this account was registered')
         
         try{
         return this.issueChallenge(user.id,VerificationPurpose.REGISTRATION,email)
